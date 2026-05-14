@@ -1,0 +1,16 @@
+Classification Report - Logistic Regression
+============================================================
+Accuracy: 0.9749
+Precision: 0.8961
+Recall: 0.9200
+F1-Score: 0.9079
+CV F1: 0.9138 ± 0.0105
+
+              precision    recall  f1-score   support
+
+         Ham       0.99      0.98      0.99       964
+        Spam       0.90      0.92      0.91       150
+
+    accuracy                           0.97      1114
+   macro avg       0.94      0.95      0.95      1114
+weighted avg       0.98      0.97      0.98      1114

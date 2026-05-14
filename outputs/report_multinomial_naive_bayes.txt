@@ -1,0 +1,16 @@
+Classification Report - Multinomial Naive Bayes
+============================================================
+Accuracy: 0.9794
+Precision: 0.9774
+Recall: 0.8667
+F1-Score: 0.9187
+CV F1: 0.9386 ± 0.0097
+
+              precision    recall  f1-score   support
+
+         Ham       0.98      1.00      0.99       964
+        Spam       0.98      0.87      0.92       150
+
+    accuracy                           0.98      1114
+   macro avg       0.98      0.93      0.95      1114
+weighted avg       0.98      0.98      0.98      1114

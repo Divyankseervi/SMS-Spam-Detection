@@ -1,0 +1,16 @@
+Classification Report - Linear SVM
+============================================================
+Accuracy: 0.9794
+Precision: 0.9379
+Recall: 0.9067
+F1-Score: 0.9220
+CV F1: 0.9283 ± 0.0138
+
+              precision    recall  f1-score   support
+
+         Ham       0.99      0.99      0.99       964
+        Spam       0.94      0.91      0.92       150
+
+    accuracy                           0.98      1114
+   macro avg       0.96      0.95      0.96      1114
+weighted avg       0.98      0.98      0.98      1114

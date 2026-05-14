@@ -1,0 +1,16 @@
+Classification Report - Random Forest
+============================================================
+Accuracy: 0.9704
+Precision: 0.9680
+Recall: 0.8067
+F1-Score: 0.8800
+CV F1: 0.8948 ± 0.0161
+
+              precision    recall  f1-score   support
+
+         Ham       0.97      1.00      0.98       964
+        Spam       0.97      0.81      0.88       150
+
+    accuracy                           0.97      1114
+   macro avg       0.97      0.90      0.93      1114
+weighted avg       0.97      0.97      0.97      1114
